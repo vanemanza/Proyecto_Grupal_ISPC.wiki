@@ -1,4 +1,4 @@
-## ETICA Y DEONTOLOGIA PROFESIONAL
+
 
 Según el caso planteado, llegamos a las siguientes conclusiones:
 Se infringieron la ley 25326 de "Protección de datos personales" art 1 (objeto), 5 (consentimiento) y 10 (deber de confidencialidad) y la ley 26388 del código penal sobre "Delitos informáticos": art 8.
